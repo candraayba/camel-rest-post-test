@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-Application<camel-rest-post-test>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "id.candra.camel.Application",
+            "projectName": "camel-rest-post-test",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
